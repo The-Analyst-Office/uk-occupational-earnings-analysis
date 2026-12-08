@@ -109,3 +109,9 @@ Data and Business Analyst | MSc Digital Business
 Office for National Statistics (ONS) - Annual Survey of Hours and Earnings.
 
 This is an independent analytical portfolio project and is not commissioned or endorsed by the ONS.
+
+## Data Licensing and Attribution
+
+Source: Office for National Statistics (ONS), Annual Survey of Hours and Earnings (ASHE), 2026 provisional data.
+Data reused under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/), subject to applicable exclusions.
+The analytical datasets presented in this repository have been adapted from the original ONS datasets. Data transformations, analytical interpretations and business recommendations are the author's own work.
