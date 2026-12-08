@@ -1,0 +1,413 @@
+occupation,soc_code,male_hourly_median,female_hourly_median,full_time_hourly_median,part_time_hourly_median,gender_pay_difference_pct,employment_pay_difference_pct
+   Chief executives and senior officials,1111,38.07,36.53,49.42,25.0,4.0451799317047525,49.41319303925537
+   Elected officers and representatives,1112,18.85,,,18.59,,
+   Production managers and directors in manufacturing,1121,27.99,26.17,30.69,20.0,6.502322257949256,34.83219289670903
+   Production managers and directors in construction,1122,27.16,21.38,27.62,20.0,21.28129602356407,27.5887038377987
+   Production managers and directors in mining and energy,1123,35.18,,34.0,,,
+   Financial managers and directors,1131,42.52,32.79,42.38,25.0,22.883349012229548,41.009910335063715
+"   Marketing, sales and advertising directors",1132,49.51,41.45,47.92,29.68,16.27953948697232,38.06343906510852
+   Public relations and communications directors,1133,41.38,37.77,41.61,,8.724021266312226,
+   Purchasing managers and directors,1134,33.11,27.78,30.92,,16.09785563273935,
+   Charitable organisation managers and directors,1135,,25.48,26.49,,,
+   Human resource managers and directors,1136,32.55,31.06,32.63,25.48,4.577572964669734,21.912350597609567
+   Information technology directors,1137,50.55,45.27,50.64,,10.445103857566753,
+   Functional managers and directors n.e.c.,1139,45.52,36.87,44.06,26.55,19.002636203866444,39.74126191556968
+"   Directors in logistics, warehousing and transport",1140,46.73,,48.53,,,
+   Managers and directors in retail and wholesale,1150,19.34,16.6,18.67,14.08,14.167528438469484,24.5848955543653
+   Officers in armed forces,1161,,,,,,
+   Senior police officers,1162,35.71,33.56,35.04,,6.0207224866984,
+"   Senior officers in fire, ambulance, prison and related services",1163,,,30.68,,,
+   Health services and public health managers and directors,1171,39.57,33.12,35.17,31.33,16.300227445034125,10.918396360534556
+   Social services managers and directors,1172,26.41,26.58,26.54,,-0.6436955698598945,
+   Managers and proprietors in agriculture and horticulture,1211,18.43,18.21,18.44,,1.1937059142702056,
+"   Managers and proprietors in forestry, fishing and related services",1212,18.41,17.68,18.88,,3.9652362846279217,
+   Hotel and accommodation managers and proprietors,1221,16.87,16.29,16.8,14.64,3.4380557202134074,12.85714285714286
+   Restaurant and catering establishment managers and proprietors,1222,15.85,15.73,15.97,14.27,0.7570977917981023,10.64495929868504
+   Publicans and managers of licensed premises,1223,18.5,18.26,19.02,,1.297297297297289,
+   Leisure and sports managers,1224,17.26,16.43,17.27,15.67,4.808806488991899,9.26462072958888
+   Travel agency managers and proprietors,1225,,,18.54,,,
+   Health care practice managers,1231,,21.46,20.86,23.14,,-10.930009587727714
+"   Residential, day and domiciliary care managers and proprietors",1232,20.27,21.2,22.03,17.72,-4.588061174148987,19.56423059464368
+   Early education and childcare services proprietors,1233,,,,,,
+   Managers in transport and distribution,1241,23.39,23.14,23.72,16.79,1.0688328345446771,29.21585160202361
+   Managers in storage and warehousing,1242,18.23,17.08,18.19,15.0,6.308283049917729,17.537108301264436
+   Managers in logistics,1243,23.99,27.72,25.0,,-15.548145060441854,
+"   Property, housing and estate managers",1251,23.69,21.34,23.18,18.95,9.919797382861972,18.248490077653152
+   Garage managers and proprietors,1252,20.31,,22.55,,,
+   Hairdressing and beauty salon managers and proprietors,1253,,15.8,15.87,14.56,,8.25456836798991
+   Waste disposal and environmental services managers,1254,28.53,,28.57,,,
+   Managers and directors in the creative industries,1255,33.71,25.28,32.64,21.61,25.00741619697419,33.79289215686275
+   Betting shop and gambling establishment managers,1256,,,15.06,,,
+   Hire services managers and proprietors,1257,,,21.01,,,
+   Directors in consultancy services,1258,41.13,,41.04,,,
+   Managers and proprietors in other services n.e.c.,1259,29.3,25.17,29.03,15.88,14.095563139931738,45.297967619703755
+   Chemical scientists,2111,24.77,17.41,21.63,,29.713362939039158,
+   Biological scientists,2112,25.66,23.33,24.88,,9.08028059236166,
+   Biochemists and biomedical scientists,2113,26.56,26.49,26.44,27.49,0.26355421686747094,-3.9712556732223794
+   Physical scientists,2114,27.81,20.35,24.73,,26.82488313556274,
+   Social and humanities scientists,2115,23.41,21.71,23.19,,7.261853908586072,
+   Natural and social science professionals n.e.c.,2119,25.01,23.53,23.82,23.83,5.917632946821272,-0.04198152812761549
+   Civil engineers,2121,25.97,23.84,25.49,27.18,8.20177127454755,-6.630051000392316
+   Mechanical engineers,2122,26.05,24.06,25.9,,7.639155470249527,
+   Electrical engineers,2123,32.7,,31.47,,,
+   Electronics engineers,2124,29.69,,29.44,,,
+   Production and process engineers,2125,24.72,24.24,24.71,,1.9417475728155358,
+   Aerospace engineers,2126,32.7,,33.05,,,
+   Engineering project managers and project engineers,2127,27.11,25.81,26.99,,4.795278495020291,
+   Engineering professionals n.e.c.,2129,25.31,24.23,25.24,23.34,4.267088107467398,7.527733755942942
+   IT project managers,2131,32.68,27.16,31.21,,16.891064871481028,
+   IT managers,2132,31.15,28.07,30.47,27.33,9.887640449438196,10.305218247456517
+"   IT business analysts, architects and systems designers",2133,34.46,29.08,33.6,27.46,15.612304120719683,18.273809523809526
+   Programmers and software development professionals ,2134,31.75,27.7,31.25,27.62,12.755905511811024,11.615999999999998
+   Cyber security professionals,2135,30.58,28.2,30.32,,7.782864617396988,
+   IT quality and testing professionals,2136,24.92,23.88,24.56,,4.173354735152499,
+   IT network professionals,2137,29.65,24.4,29.49,,17.706576728499158,
+   Information technology professionals n.e.c.,2139,30.32,28.11,29.98,26.2,7.288918205804753,12.608405603735829
+   Web design professionals,2141,25.36,,25.37,,,
+   Graphic and multimedia designers,2142,19.25,17.84,19.13,17.35,7.324675324675326,9.304756926293766
+   Conservation professionals,2151,19.35,19.14,19.06,20.08,1.0852713178294617,-5.351521511017836
+   Environment professionals,2152,24.96,22.1,23.9,22.12,11.45833333333333,7.447698744769865
+   Research and development (R&D) managers ,2161,31.2,30.88,31.06,27.35,1.0256410256410264,11.944623309723108
+"   Other researchers, unspecified discipline",2162,23.22,24.13,23.67,23.26,-3.9190353143841525,1.7321504013519229
+   Generalist medical practitioners,2211,36.44,37.36,30.69,53.03,-2.524698133918775,-72.79244053437601
+   Specialist medical practitioners,2212,53.45,47.48,48.61,69.03,11.16931711880263,-42.00781732153878
+   Physiotherapists,2221,25.0,26.25,24.66,27.82,-5.0,-12.814274128142742
+   Occupational therapists,2222,25.05,24.61,24.61,24.67,1.756487025948109,-0.24380333197887963
+   Speech and language therapists,2223,,24.87,23.54,26.46,,-12.404418011894656
+   Psychotherapists and cognitive behaviour therapists,2224,,26.63,25.24,28.9,,-14.500792393026943
+   Clinical psychologists,2225,,33.07,29.72,34.05,,-14.569313593539698
+   Other psychologists,2226,,28.08,21.49,33.61,,-56.3983248022336
+   Therapy professionals n.e.c.,2229,23.44,19.94,18.89,24.56,14.93174061433447,-30.015881418740065
+   Midwifery nurses,2231,,26.58,26.49,27.57,,-4.0770101925254885
+   Community nurses,2232,24.6,23.8,23.55,23.87,3.252032520325206,-1.3588110403397038
+   Specialist nurses,2233,24.46,25.26,24.61,25.68,-3.270645952575636,-4.347826086956523
+   Nurse practitioners,2234,27.48,26.4,26.49,26.56,3.9301310043668187,-0.2642506606266527
+   Mental health nurses,2235,23.11,23.3,22.4,24.61,-0.8221549112938178,-9.866071428571432
+   Children's nurses,2236,,23.31,22.93,23.18,,-1.0902747492368077
+   Other nursing professionals ,2237,24.29,23.79,23.7,24.11,2.058460271716756,-1.7299578059071736
+   Veterinarians,2240,26.77,28.3,26.78,30.83,-5.715353007097502,-15.123226288274822
+   Pharmacists,2251,29.35,28.23,28.64,28.9,3.816013628620105,-0.9078212290502723
+   Optometrists,2252,29.76,26.49,25.52,30.65,10.98790322580646,-20.101880877742943
+   Dental practitioners,2253,,34.83,,,,
+   Medical radiographers,2254,26.7,26.55,25.95,28.88,0.5617977528089835,-11.290944123314064
+   Paramedics,2255,28.42,25.9,26.65,29.07,8.866995073891635,-9.080675422138844
+   Podiatrists,2256,,25.23,20.83,,,
+   Other health professionals n.e.c.,2259,25.26,23.0,23.09,24.61,8.946951702296126,-6.582936336076221
+   Higher education teaching professionals,2311,30.34,27.55,30.07,25.96,9.195781147000655,13.66810774858663
+   Further education teaching professionals,2312,25.66,26.03,25.36,27.71,-1.441932969602498,-9.26656151419559
+   Secondary education teaching professionals,2313,31.3,30.26,30.18,32.07,3.322683706070285,-6.262425447316105
+   Primary education teaching professionals,2314,30.53,30.09,30.09,30.33,1.4412053717654807,-0.7976071784646009
+   Nursery education teaching professionals,2315,,19.35,19.82,18.24,,7.971745711402632
+   Special needs education teaching professionals,2316,28.77,29.84,28.88,31.44,-3.7191518943343773,-8.864265927977847
+   Teachers of English as a foreign language,2317,,23.25,23.46,,,
+   Teaching professionals n.e.c.,2319,24.27,21.75,23.3,22.34,10.383189122373299,4.120171673819746
+   Head teachers and principals,2321,46.8,45.27,44.96,54.85,3.2692307692307567,-21.997330960854093
+   Education managers ,2322,29.01,25.04,26.74,23.2,13.684936228886599,13.238593866866116
+   Education advisers and school inspectors,2323,25.14,27.08,26.27,26.33,-7.716785998408901,-0.22839741149599818
+   Early education and childcare services managers,2324,,16.96,17.18,16.21,,5.646100116414429
+   Other educational professionals n.e.c,2329,23.03,22.19,21.83,25.01,3.6474164133738594,-14.567109482363735
+   Barristers and judges,2411,32.1,36.44,34.28,36.94,-13.52024922118379,-7.759626604434063
+   Solicitors and lawyers,2412,35.65,30.12,31.15,33.03,15.511921458625519,-6.035313001605145
+   Legal professionals n.e.c.,2419,22.97,19.3,20.39,17.86,15.977361776229856,12.40804315841099
+   Chartered and certified accountants,2421,26.61,27.37,27.1,26.15,-2.8560691469372474,3.5055350553505638
+   Finance and investment analysts and advisers,2422,28.53,26.43,28.49,23.82,7.360672975814936,16.391716391716386
+   Taxation experts,2423,30.42,23.48,27.12,,22.813938198553586,
+   Management consultants and business analysts,2431,30.4,27.4,29.2,28.86,9.868421052631579,1.1643835616438352
+   Marketing and commercial managers,2432,31.32,24.65,28.09,20.81,21.2962962962963,25.916696333214674
+"   Actuaries, economists and statisticians",2433,32.59,29.43,32.2,,9.696225836146068,
+   Business and related research professionals,2434,23.15,21.29,22.5,20.06,8.034557235421165,10.84444444444445
+   Professional/Chartered company secretaries ,2435,,,,,,
+"   Business, research and administrative professionals n.e.c.",2439,32.59,30.01,31.57,25.39,7.916538815587608,19.5755464048147
+   Business and financial project management professionals,2440,32.84,29.41,32.05,24.38,10.444579780755186,23.931357254290166
+   Architects,2451,25.45,22.68,24.02,24.42,10.884086444007856,-1.665278934221491
+"   Chartered architectural technologists, planning officers and consultants",2452,23.38,19.88,22.52,,14.970059880239523,
+   Quantity surveyors,2453,26.3,24.51,26.2,,6.806083650190111,
+   Chartered surveyors,2454,25.5,24.26,25.14,24.75,4.86274509803921,1.55131264916468
+   Construction project managers and related professionals,2455,23.84,24.77,24.08,25.62,-3.9010067114093947,-6.395348837209314
+   Social workers,2461,25.42,24.61,24.86,24.48,3.1864673485444617,1.5285599356395776
+   Probation officers,2462,,,,,,
+   Clergy,2463,17.34,,17.34,17.05,,1.6724336793540895
+   Youth work professionals,2464,,,20.75,,,
+   Welfare professionals n.e.c.,2469,23.47,22.49,24.46,18.46,4.175543246697915,24.529844644317254
+   Librarians,2471,,20.11,22.52,17.34,,23.00177619893428
+   Archivists and curators,2472,20.53,20.14,21.14,,1.8996590355577232,
+   Quality control and planning engineers,2481,23.58,23.93,23.57,26.72,-1.4843087362171392,-13.364446330080604
+   Quality assurance and regulatory professionals,2482,28.39,25.54,27.2,21.59,10.038746037337095,20.625
+   Environmental health professionals,2483,26.03,21.96,23.75,,15.635804840568577,
+   Newspaper and periodical editors,2491,23.76,23.2,23.52,23.44,2.356902356902366,0.3401360544217614
+   Newspaper and periodical journalists and reporters,2492,23.55,22.6,23.54,,4.03397027600849,
+   Public relations professionals,2493,21.05,20.34,21.36,17.44,3.3729216152019044,18.352059925093624
+   Advertising accounts managers and creative directors,2494,27.25,24.72,26.79,19.89,9.284403669724774,25.7558790593505
+   Laboratory technicians,3111,15.38,15.33,15.65,14.52,0.3250975292587822,7.2204472843450525
+   Electrical and electronics technicians ,3112,19.8,,19.22,,,
+   Engineering technicians ,3113,22.95,24.09,22.96,24.65,-4.967320261437911,-7.360627177700338
+   Building and civil engineering technicians ,3114,17.49,16.59,17.5,,5.14579759862778,
+   Quality assurance technicians ,3115,19.93,18.01,19.59,15.2,9.63371801304565,22.409392547217973
+"   Planning, process and production technicians",3116,18.69,17.47,18.35,16.28,6.527554842161597,11.280653950953678
+"   Science, engineering and production technicians n.e.c.",3119,18.68,16.64,18.56,15.93,10.92077087794432,14.170258620689651
+"   CAD, drawing and architectural technicians",3120,18.7,17.08,18.36,15.59,8.663101604278081,15.087145969498907
+   IT operations technicians,3131,19.97,19.02,19.83,17.17,4.757135703555329,13.414019162884502
+   IT user support technicians,3132,19.16,18.31,19.08,16.16,4.436325678496876,15.303983228511523
+   Database administrators and web content technicians,3133,22.13,20.58,22.0,16.41,7.004066877541802,25.40909090909091
+   Dispensing opticians,3211,,16.25,16.7,,,
+   Pharmaceutical technicians,3212,16.1,17.28,17.04,16.56,-7.329192546583848,2.8169014084507067
+   Medical and dental technicians,3213,16.73,16.48,16.42,17.93,1.4943215780035863,-9.1961023142509
+   Complementary health associate professionals,3214,,15.1,15.1,,,
+   Health associate professionals n.e.c.,3219,,16.65,16.52,17.36,,-5.084745762711863
+   Youth and community workers,3221,16.93,17.01,18.16,15.0,-0.47253396337862874,17.400881057268723
+   Child and early years officers,3222,19.99,18.05,18.85,16.72,9.704852426213096,11.299734748010623
+   Housing officers,3223,18.43,18.71,18.92,15.59,-1.519262072707548,17.600422832980982
+   Counsellors,3224,16.39,18.32,17.26,19.27,-11.77547284929835,-11.645422943221307
+   Welfare and housing associate professionals n.e.c.,3229,16.11,16.43,16.84,15.43,-1.9863438857852282,8.372921615201902
+   Higher level teaching assistants,3231,,17.41,17.37,17.55,,-1.0362694300518118
+   Early education and childcare practitioners,3232,13.93,13.66,13.68,13.63,1.9382627422828396,0.36549707602338405
+   Veterinary nurses,3240,,16.0,15.85,16.91,,-6.687697160883284
+   Non-commissioned officers and other ranks,3311,,,,,,
+   Police officers (sergeant and below),3312,25.52,24.51,25.29,26.12,3.9576802507836915,-3.2819296164491965
+   Fire service officers (watch manager and below),3313,20.86,18.66,20.08,25.22,10.546500479386383,-25.597609561752993
+   Prison service officers (below principal officer),3314,21.2,19.56,20.93,20.2,7.735849056603776,3.487816531294794
+   Protective service associate professionals n.e.c.,3319,23.36,21.53,22.71,20.98,7.833904109589033,7.617789520035228
+   Artists,3411,18.92,17.31,19.11,16.6,8.509513742071896,13.134484563055981
+"   Authors, writers and translators",3412,22.25,19.43,21.91,21.3,12.674157303370787,2.7841168416248263
+"   Actors, entertainers and presenters",3413,,14.95,,14.45,,
+   Dancers and choreographers,3414,,27.41,,,,
+   Musicians,3415,,,15.32,,,
+"   Arts officers, producers and directors",3416,21.43,20.66,21.41,18.9,3.593093793747082,11.723493694535271
+"   Photographers, audio-visual and broadcasting equipment operators",3417,17.83,18.03,17.9,16.17,-1.1217049915872286,9.664804469273726
+   Interior designers,3421,19.16,19.45,19.69,,-1.5135699373695153,
+"   Clothing, fashion and accessories designers",3422,,19.16,18.93,,,
+   Design occupations n.e.c.,3429,22.01,19.87,21.7,,9.7228532485234,
+   Sports players,3431,16.71,13.66,,13.87,18.252543387193302,
+"   Sports coaches, instructors and officials",3432,15.59,16.02,15.69,15.77,-2.758178319435534,-0.5098789037603574
+   Fitness and wellbeing instructors,3433,13.75,15.43,15.55,14.27,-12.218181818181815,8.2315112540193
+   Aircraft pilots and air traffic controllers,3511,53.33,,,,,
+   Ship and hovercraft officers,3512,27.7,,28.34,,,
+   Legal associate professionals,3520,22.48,17.35,19.15,17.76,22.820284697508892,7.258485639686669
+   Brokers,3531,34.71,25.01,31.43,,27.945836934600976,
+   Insurance underwriters,3532,29.0,23.01,26.11,21.24,20.6551724137931,18.651857525852165
+   Financial and accounting technicians,3533,30.14,30.15,30.52,,-0.0331785003317784,
+   Financial accounts managers,3534,28.72,23.54,26.17,21.23,18.036211699164344,18.876576232327096
+"   Estimators, valuers and assessors",3541,21.48,20.76,21.21,22.52,3.351955307262564,-6.17633191890617
+   Importers and exporters,3542,,17.6,17.78,,,
+   Project support officers,3543,19.61,18.05,19.31,16.15,7.955124936257005,16.364577938891767
+   Data analysts,3544,22.72,21.53,22.2,22.26,5.237676056338018,-0.2702702702702805
+   Business associate professionals n.e.c.,3549,23.15,18.26,21.08,15.7,21.123110151187895,25.521821631878556
+   Buyers and procurement officers,3551,20.51,20.0,20.81,18.62,2.486591906387136,10.523786641037953
+   Business sales executives,3552,20.44,17.34,19.51,15.98,15.166340508806266,18.09328549461815
+   Merchandisers ,3553,15.56,13.86,17.51,13.02,10.925449871465302,25.642490005711032
+   Marketing associate professionals,3554,19.03,17.15,18.38,15.3,9.879138202837638,16.75734494015233
+   Estate agents and auctioneers,3555,16.48,15.13,16.35,13.95,8.191747572815531,14.678899082568819
+   Sales accounts and business development managers,3556,29.19,26.39,28.75,21.08,9.59232613908873,26.678260869565225
+   Events managers and organisers,3557,16.13,16.09,16.74,15.49,0.24798512089274116,7.467144563918747
+   Public services associate professionals,3560,22.17,21.11,22.09,20.29,4.781235904375292,8.148483476686287
+   Human resources and industrial relations officers,3571,18.74,18.41,18.66,17.5,1.760939167556021,6.216505894962488
+   Careers advisers and vocational guidance specialists,3572,17.19,17.81,17.43,20.32,-3.6067481093658955,-16.58060814687321
+   Information technology trainers,3573,,,20.44,,,
+   Other vocational and industrial trainers,3574,20.43,19.17,20.25,18.0,6.167400881057259,11.11111111111111
+   Inspectors of standards and regulations,3581,20.21,22.36,21.64,17.64,-10.638297872340418,18.484288354898336
+   Health and safety managers and officers,3582,25.22,22.26,24.45,21.59,11.736716891356057,11.697341513292432
+   National government administrative occupations,4111,16.65,16.65,16.72,16.65,0.0,0.41866028708134145
+   Local government administrative occupations,4112,17.88,15.93,16.89,15.01,10.906040268456373,11.130846654825346
+   Officers of non-governmental organisations,4113,16.32,16.2,16.45,16.01,0.7352941176470649,2.6747720364741503
+   Credit controllers,4121,16.59,15.98,16.42,15.84,3.6769138034960784,3.5322777101096334
+"   Book-keepers, payroll managers and wages clerks",4122,17.5,16.69,17.43,16.1,4.628571428571422,7.630522088353405
+   Bank and post office clerks,4123,16.6,15.83,16.57,15.29,4.638554216867478,7.724803862401938
+   Finance officers,4124,17.63,17.22,17.82,16.13,2.3255813953488382,9.483726150392824
+   Financial administrative occupations n.e.c.,4129,15.07,15.47,15.69,14.9,-2.6542800265428026,5.03505417463352
+   Records clerks and assistants,4131,16.25,14.91,15.87,14.05,8.246153846153845,11.468178954001251
+   Pensions and insurance clerks and assistants,4132,16.47,16.35,16.4,17.39,0.7285974499089098,-6.0365853658536714
+   Stock control clerks and assistants,4133,16.19,15.1,16.2,14.07,6.732550957381108,13.148148148148142
+   Transport and distribution clerks and assistants,4134,17.18,15.98,16.87,14.95,6.984866123399297,11.381149970361598
+   Library clerks and assistants,4135,15.93,15.08,16.54,14.39,5.335844318895164,12.998790810157187
+   Human resources administrative occupations,4136,15.06,15.37,15.21,15.96,-2.0584329349269503,-4.930966469428007
+   Office managers,4141,22.59,18.88,20.45,16.46,16.423196104471007,19.511002444987767
+   Office supervisors,4142,18.76,17.56,18.39,15.68,6.396588486140739,14.736269711799896
+   Customer service managers,4143,20.89,19.24,21.82,13.56,7.898516036381054,37.855178735105405
+   Sales administrators,4151,16.11,14.73,15.27,13.82,8.566108007448783,9.495743287491809
+   Data entry administrators,4152,16.63,15.18,16.44,13.77,8.719182200841848,16.240875912408768
+   Other administrative occupations n.e.c.,4159,15.94,15.26,15.82,15.0,4.26599749058971,5.183312262958283
+   Medical secretaries,4211,13.94,14.52,14.82,14.12,-4.160688665710187,4.723346828609993
+   Legal secretaries,4212,,14.95,14.78,14.97,,-1.2855209742895892
+   School secretaries,4213,15.77,15.67,15.76,15.57,0.6341154090044366,1.2055837563451746
+   Company secretaries and administrators,4214,,17.37,19.43,16.33,,15.954709212557908
+   Personal assistants and other secretaries,4215,15.07,16.85,19.56,14.81,-11.811546118115468,24.2842535787321
+   Receptionists,4216,13.54,13.51,13.77,13.36,0.22156573116690814,2.9774872912127828
+   Typists and related keyboard occupations,4217,,14.5,15.32,,,
+   Farmers,5111,16.34,,16.74,,,
+   Horticultural trades,5112,14.14,13.55,14.19,,4.172560113154171,
+   Gardeners and landscape gardeners,5113,14.49,14.98,14.81,13.9,-3.381642512077296,6.144496961512493
+   Groundsmen and greenkeepers,5114,14.3,,14.5,13.68,,5.655172413793105
+   Agricultural and fishing trades n.e.c.,5119,15.59,14.16,15.59,14.52,9.172546504169338,6.863373957665172
+   Sheet metal workers,5211,16.51,,16.5,,,
+"   Metal plate workers, smiths, moulders and related occupations",5212,16.96,,17.16,,,
+   Welding trades,5213,17.32,,17.31,,,
+   Pipe fitters,5214,21.16,,21.65,,,
+   Metal machining setters and setter-operators,5221,18.02,,17.92,,,
+"   Tool makers, tool fitters and markers-out",5222,21.07,,21.07,,,
+   Metal working production and maintenance fitters,5223,19.86,20.95,20.15,15.28,-5.488418932527693,24.16873449131513
+   Precision instrument makers and repairers,5224,19.2,,19.24,,,
+   Air-conditioning and refrigeration installers and repairers,5225,19.6,,18.82,,,
+"   Vehicle technicians, mechanics and electricians",5231,17.6,16.61,17.83,13.97,5.625000000000011,21.648906337633193
+   Vehicle body builders and repairers ,5232,17.82,,18.06,,,
+   Vehicle paint technicians,5233,18.09,,18.02,,,
+   Aircraft maintenance and related trades,5234,25.24,,24.84,,,
+   Boat and ship builders and repairers,5235,17.14,,16.58,,,
+   Rail and rolling stock builders and repairers,5236,30.42,,30.4,,,
+   Electricians and electrical fitters,5241,19.5,15.42,19.54,14.8,20.923076923076923,24.257932446264068
+   Telecoms and related network installers and repairers,5242,20.41,19.24,20.29,,5.7324840764331295,
+"   TV, video and audio servicers and repairers",5243,16.76,,16.47,,,
+   Computer system and equipment installers and servicers,5244,20.22,,19.96,,,
+   Security system installers and repairers,5245,18.9,,18.93,,,
+   Electrical service and maintenance mechanics and repairers,5246,20.81,,20.8,,,
+   Electrical and electronic trades n.e.c.,5249,22.46,,22.76,,,
+"   Skilled metal, electrical and electronic trades supervisors",5250,22.72,18.92,22.34,,16.725352112676045,
+   Steel erectors,5311,17.28,,17.66,,,
+   Stonemasons and related trades,5312,17.4,,16.08,,,
+   Bricklayers ,5313,17.01,,17.0,,,
+"   Roofers, roof tilers and slaters",5314,16.58,,16.91,,,
+   Plumbers & heating and ventilating installers and repairers,5315,18.97,,19.0,14.73,,22.47368421052631
+   Carpenters and joiners,5316,17.5,,17.5,15.23,,12.97142857142857
+"   Glaziers, window fabricators and fitters",5317,15.0,,15.22,,,
+   Construction and building trades n.e.c.,5319,17.73,17.5,18.02,14.71,1.2972363226170356,18.368479467258595
+   Plasterers,5321,17.5,,17.5,,,
+   Floorers and wall tilers,5322,15.81,,16.04,,,
+   Painters and decorators,5323,16.48,,16.46,,,
+   Construction and building trades supervisors,5330,21.58,18.53,21.36,,14.13345690454123,
+   Upholsterers,5411,15.96,,16.01,,,
+   Footwear and leather working trades,5412,15.52,,14.96,,,
+   Tailors and dressmakers,5413,,13.0,14.23,,,
+"   Textiles, garments and related trades n.e.c.",5419,16.35,13.53,15.14,,17.24770642201836,
+   Pre-press technicians,5421,,,,,,
+   Printers,5422,16.15,,17.04,,,
+   Print finishing and binding workers,5423,14.17,,14.39,,,
+   Butchers,5431,14.58,13.25,14.59,13.07,9.122085048010975,10.418094585332417
+   Bakers and flour confectioners,5432,14.05,14.15,14.24,13.7,-0.7117437722419904,3.7921348314606806
+   Fishmongers and poultry dressers,5433,13.35,,,,,
+   Chefs,5434,15.3,14.76,15.62,13.86,3.5294117647058885,11.267605633802816
+   Cooks,5435,13.67,14.12,14.25,13.79,-3.2918800292611508,3.228070175438603
+   Catering and bar managers,5436,16.34,15.14,16.22,14.04,7.343941248470008,13.440197287299629
+"   Glass and ceramics makers, decorators and finishers",5441,17.59,,15.83,,,
+   Furniture makers and other craft woodworkers,5442,15.0,,15.46,,,
+   Florists,5443,,13.2,,,,
+   Other skilled trades n.e.c.,5449,15.52,14.44,15.48,,6.958762886597938,
+   Early education and childcare assistants,6111,14.23,14.2,14.2,14.22,0.21082220660577047,-0.1408450704225447
+   Teaching assistants,6112,15.48,15.18,15.18,15.23,1.9379844961240356,-0.3293807641633775
+   Educational support assistants,6113,14.79,15.22,15.02,15.28,-2.9073698444895304,-1.731025299600531
+   Childminders,6114,,13.0,,12.81,,
+   Nannies and au pairs,6116,,17.03,16.84,17.0,,-0.9501187648456066
+   Playworkers,6117,14.62,13.98,13.62,14.04,4.377564979480156,-3.083700440528634
+   Pest control officers,6121,15.4,,15.35,,,
+   Animal care services occupations n.e.c.,6129,13.75,13.24,13.5,13.18,3.7090909090909077,2.3703703703703725
+   Nursing auxiliaries and assistants,6131,15.81,15.2,15.42,15.18,3.8583175205566174,1.5564202334630364
+   Ambulance staff (excluding paramedics),6132,15.8,15.38,15.85,15.17,2.6582278481012653,4.290220820189273
+   Dental nurses,6133,,14.94,14.61,15.07,,-3.1485284052019225
+   Houseparents and residential wardens,6134,17.1,16.0,16.51,15.05,6.432748538011704,8.843125378558454
+   Care workers and home carers,6135,14.0,14.05,13.97,14.17,-0.3571428571428622,-1.4316392269148124
+   Senior care workers,6136,14.76,14.84,14.84,14.72,-0.542005420054201,0.8086253369272184
+   Care escorts,6137,13.8,13.68,16.16,13.67,0.8695652173913114,15.408415841584159
+"   Undertakers, mortuary and crematorium assistants",6138,15.05,15.08,15.67,14.24,-0.1993355481727532,9.125717932354817
+   Sports and leisure assistants,6211,13.87,14.05,14.87,13.83,-1.2977649603460815,6.993947545393405
+   Travel agents,6212,15.73,14.08,15.15,13.54,10.489510489510492,10.627062706270635
+   Air travel assistants,6213,14.4,15.04,14.52,14.88,-4.444444444444437,-2.4793388429752152
+   Rail travel assistants,6214,25.89,23.71,26.12,,8.420239474700656,
+   Leisure and travel service occupations n.e.c.,6219,14.34,13.95,13.75,14.4,2.719665271966531,-4.72727272727273
+   Hairdressers and barbers,6221,12.71,12.89,13.57,12.71,-1.4162077104641992,6.337509211495942
+   Beauticians and related occupations,6222,12.71,13.05,13.35,12.9,-2.6750590086546016,3.3707865168539275
+   Housekeepers and related occupations,6231,13.77,13.4,13.9,13.19,2.687000726216407,5.107913669064755
+   Caretakers,6232,14.86,14.11,15.27,13.98,5.0471063257065945,8.447937131630642
+   Cleaning and housekeeping managers and supervisors,6240,15.53,14.72,15.26,14.37,5.215711526078549,5.832241153342074
+   Bed and breakfast and guest house owners and proprietors ,6250,,,,,,
+   Police community support officers,6311,19.15,19.66,19.6,,-2.6631853785900867,
+   Parking and civil enforcement occupations,6312,14.53,17.13,15.07,14.26,-17.89401238816242,5.374917053749174
+   Sales and retail assistants,7111,13.54,13.3,13.85,13.28,1.7725258493352916,4.115523465703974
+   Retail cashiers and check-out operators,7112,14.19,13.54,14.0,13.75,4.580690627202258,1.7857142857142856
+   Telephone salespersons,7113,15.65,14.24,15.41,14.39,9.009584664536742,6.61907852044127
+   Pharmacy and optical dispensing assistants,7114,13.41,13.26,13.44,13.14,1.118568232662195,2.232142857142849
+   Vehicle and parts salespersons and advisers,7115,15.03,14.53,15.03,13.43,3.3266799733865606,10.645375914836992
+   Collector salespersons and credit agents,7121,,,,,,
+"   Debt, rent and other cash collectors",7122,14.82,14.59,15.46,13.4,1.5519568151147127,13.324708926261323
+   Roundspersons and van salespersons,7123,16.31,,15.11,16.37,,-8.338848444738595
+   Market and street traders and assistants,7124,,,,,,
+   Visual merchandisers and related occupations,7125,,14.57,14.67,,,
+   Sales related occupations n.e.c.,7129,16.82,15.18,16.05,15.12,9.750297265160526,5.794392523364495
+   Shopkeepers and owners - retail and wholesale,7131,16.02,15.22,16.22,13.93,4.99375780274656,14.118372379778046
+   Sales supervisors - retail and wholesale ,7132,15.31,14.48,15.5,13.75,5.421293272370999,11.29032258064516
+   Call and contact centre occupations,7211,14.72,15.13,14.87,14.76,-2.785326086956523,0.7397444519166069
+   Telephonists,7212,,15.04,15.04,14.32,,4.787234042553185
+   Communication operators,7213,18.29,19.31,19.26,18.02,-5.576817933296882,6.438213914849439
+   Market research interviewers,7214,14.62,14.26,,14.39,2.4623803009575886,
+   Customer service occupations n.e.c.,7219,14.14,14.13,14.8,13.4,0.07072135785006921,9.459459459459461
+   Customer service supervisors,7220,16.43,17.04,18.02,13.21,-3.7127206329884324,26.692563817980012
+"   Food, drink and tobacco process operatives",8111,14.61,13.51,14.5,13.01,7.529089664613277,10.27586206896552
+   Textile process operatives,8112,14.1,13.81,14.16,,2.056737588652476,
+   Chemical and related process operatives,8113,16.54,16.64,16.86,,-0.6045949214026688,
+   Plastics process operatives,8114,15.96,14.51,16.0,,9.08521303258146,
+   Metal making and treating process operatives,8115,16.58,,16.48,,,
+   Process operatives n.e.c.,8119,14.94,13.57,14.88,,9.170013386880852,
+   Metal working machine operatives ,8120,15.77,14.29,15.48,,9.384908053265697,
+   Paper and wood machine operatives,8131,15.47,,15.41,,,
+   Mining and quarry workers and related operatives,8132,16.43,,16.43,,,
+   Energy plant operatives,8133,19.75,,20.91,,,
+   Water and sewerage plant operatives,8134,18.68,,18.68,,,
+   Printing machine assistants,8135,15.18,,14.78,,,
+   Plant and machine operatives n.e.c.,8139,15.85,,15.84,,,
+   Assemblers (electrical and electronic products),8141,15.2,13.8,15.01,13.22,9.210526315789465,11.925383077948029
+   Assemblers (vehicles and metal goods),8142,15.62,13.78,15.5,13.65,11.7797695262484,11.935483870967738
+   Routine inspectors and testers,8143,17.69,14.96,16.94,14.54,15.432447710570946,14.167650531286908
+"   Weighers, graders and sorters",8144,15.35,14.14,14.39,,7.882736156351785,
+"   Tyre, exhaust and windscreen fitters",8145,14.32,,14.63,,,
+   Sewing machinists,8146,13.97,13.4,13.44,13.48,4.080171796707232,-0.2976190476190545
+   Assemblers and routine operatives n.e.c.,8149,14.99,13.84,14.94,13.29,7.671781187458309,11.044176706827312
+"   Scaffolders, stagers and riggers",8151,22.5,,22.56,,,
+   Road construction operatives,8152,17.1,,17.06,,,
+   Rail construction and maintenance operatives,8153,23.18,,23.82,,,
+   Construction operatives n.e.c.,8159,15.94,14.16,16.2,14.0,11.166875784190712,13.580246913580243
+"   Production, factory and assembly supervisors",8160,20.25,16.03,18.8,,20.8395061728395,
+   Large goods vehicle drivers,8211,17.1,16.73,17.17,16.62,2.163742690058485,3.203261502620854
+   Bus and coach drivers,8212,16.5,15.86,16.67,15.62,3.8787878787878824,6.298740251949625
+   Taxi and cab drivers and chauffeurs,8213,15.17,,15.04,14.15,,5.917553191489354
+   Delivery drivers and couriers,8214,13.71,12.8,14.14,13.0,6.637490882567469,8.062234794908067
+   Driving instructors,8215,19.96,,,,,
+   Road transport drivers n.e.c.,8219,14.96,14.87,15.19,14.66,0.6016042780748773,3.489137590520075
+   Crane drivers,8221,18.81,,18.64,,,
+   Fork-lift truck drivers,8222,14.75,,14.8,,,
+   Mobile machine drivers and operatives n.e.c.,8229,17.4,14.96,17.47,,14.022988505747113,
+   Train and tram drivers,8231,40.33,40.35,40.34,,-0.04959087527895643,
+   Marine and waterways transport operatives,8232,19.72,,20.1,,,
+   Air transport operatives,8233,17.21,,17.54,13.26,,24.401368301026224
+   Rail transport operatives,8234,26.39,,26.62,,,
+   Other drivers and transport operatives n.e.c.,8239,16.5,,17.76,,,
+   Farm workers,9111,14.01,12.97,13.99,13.05,7.423269093504634,6.71908506075768
+   Forestry and related workers,9112,14.24,,15.03,,,
+   Fishing and other elementary agriculture occupations n.e.c.,9119,13.79,13.31,13.53,13.73,3.4807831762146386,-1.4781966001478277
+   Groundworkers,9121,18.34,,18.51,,,
+   Elementary construction occupations n.e.c.,9129,14.5,13.21,14.64,13.35,8.896551724137925,8.81147540983607
+   Industrial cleaning process occupations,9131,13.78,13.17,14.06,12.71,4.426705370101593,9.601706970128019
+"   Packers, bottlers, canners and fillers",9132,14.12,13.36,13.9,13.0,5.382436260623228,6.4748201438848945
+   Elementary process plant occupations n.e.c.,9139,15.19,13.95,15.3,13.25,8.163265306122451,13.398692810457522
+"   Postal workers, mail sorters and messengers",9211,15.18,15.11,15.21,15.06,0.46113306982872393,0.9861932938856038
+   Elementary administration occupations n.e.c.,9219,13.41,13.21,13.76,12.96,1.4914243102162512,5.813953488372086
+   Window cleaners,9221,,,,,,
+   Street cleaners,9222,14.56,,14.58,,,
+   Cleaners and domestics,9223,13.45,13.44,13.7,13.38,0.07434944237918058,2.3357664233576534
+"   Launderers, dry cleaners and pressers",9224,13.32,13.18,13.21,13.05,1.0510510510510553,1.2112036336109018
+   Refuse and salvage occupations,9225,14.36,,14.35,14.5,,-1.0452961672473893
+   Vehicle valeters and cleaners,9226,13.0,,13.34,,,
+   Elementary cleaning occupations n.e.c.,9229,14.58,,14.42,,,
+   Security guards and related occupations,9231,14.62,15.08,15.32,14.0,-3.146374829001374,8.616187989556137
+   School midday and crossing patrol occupations,9232,14.4,14.21,14.94,14.2,1.3194444444444409,4.953145917001341
+   Exam invigilators,9233,14.63,14.62,,14.63,0.06835269993165799,
+   Shelf fillers,9241,12.89,12.71,14.6,12.71,1.3964313421256767,12.945205479452046
+   Elementary sales occupations n.e.c.,9249,,,,,,
+   Elementary storage supervisors,9251,16.15,14.9,16.13,12.96,7.739938080495346,19.652820830750144
+   Warehouse operatives,9252,14.45,13.83,14.44,13.77,4.2906574394463615,4.6398891966759
+   Delivery operatives,9253,13.98,13.57,14.74,12.94,2.932761087267526,12.211668928086842
+   Elementary storage occupations n.e.c.,9259,17.31,,17.27,,,
+   Bar and catering supervisors,9261,14.06,14.1,14.16,13.88,-0.28449502133712057,1.9774011299434981
+   Hospital porters,9262,15.89,,15.89,15.8,,0.5663939584644421
+   Kitchen and catering assistants,9263,12.91,13.19,13.51,12.9,-2.168861347792404,4.515173945225754
+   Waiters and waitresses,9264,13.0,12.75,13.37,12.75,1.9230769230769231,4.637247569184736
+   Bar staff,9265,12.91,12.77,13.5,12.75,1.0844306738962088,5.555555555555555
+   Coffee shop workers,9266,12.8,12.86,13.05,12.79,-0.46874999999999,1.9923371647509698
+   Leisure and theme park attendants,9267,13.56,13.48,13.76,13.45,0.5899705014749268,2.25290697674419
+   Other elementary services occupations n.e.c.,9269,13.69,13.84,14.1,13.46,-1.0956902848794767,4.539007092198573

@@ -1,0 +1,28 @@
+occupation,soc_code,annual_pay_median,hourly_pay_median,weekly_pay_median,paid_hours_median,hourly_pay_median_change_pct,hourly_pay_vs_national_pct
+   Information technology directors,1137,95486.3,49.64,1871.8,37.3,3.8,161.26315789473685
+"   Marketing, sales and advertising directors",1132,92352.7,47.04,1751.7,37.5,3.4,147.57894736842104
+   Directors in consultancy services,1258,,37.77,1331.2,37.3,-3.8,98.78947368421053
+   Financial managers and directors,1131,67113.4,37.66,1336.7,35.9,3.3,98.21052631578947
+"   IT business analysts, architects and systems designers",2133,63819.8,33.5,1248.4,37.4,6.9,76.31578947368422
+"   Actuaries, economists and statisticians",2433,59799.1,31.78,1148.9,36.0,13.7,67.26315789473685
+   Business and financial project management professionals,2440,61136.6,31.48,1184.4,37.3,6.4,65.6842105263158
+"   Business, research and administrative professionals n.e.c.",2439,57431.0,31.33,1110.5,36.9,3.7,64.89473684210525
+   Programmers and software development professionals ,2134,58770.1,31.1,1149.9,37.5,6.7,63.6842105263158
+   Cyber security professionals,2135,55313.5,30.17,1106.1,37.4,4.9,58.789473684210535
+   Financial and accounting technicians,3533,54659.1,30.15,1054.1,37.0,8.3,58.68421052631578
+   Information technology professionals n.e.c.,2139,56664.3,29.93,1111.0,37.5,11.1,57.52631578947368
+   Management consultants and business analysts,2431,54272.0,29.19,1036.1,37.0,4.4,53.63157894736843
+   Sales accounts and business development managers,3556,56920.4,28.26,1054.1,37.5,1.8,48.736842105263165
+   Finance and investment analysts and advisers,2422,50526.1,28.0,996.1,35.0,5.4,47.368421052631575
+   Marketing and commercial managers,2432,52260.1,27.14,987.4,37.4,-0.8,42.8421052631579
+   Chartered and certified accountants,2421,47114.1,27.03,953.0,37.0,4.9,42.26315789473685
+   Financial accounts managers,3534,46729.6,25.21,888.9,36.3,4.8,32.684210526315795
+   Business and related research professionals,2434,40818.0,22.32,787.0,36.9,4.0,17.473684210526315
+   Data analysts,3544,39926.5,22.23,787.7,36.9,8.2,17.0
+   Information technology trainers,3573,37209.1,20.54,724.8,36.9,-2.8,8.105263157894733
+   Business associate professionals n.e.c.,3549,35750.4,19.81,703.6,36.9,8.1,4.263157894736835
+   Business sales executives,3552,40000.0,19.16,730.2,37.6,4.8,0.8421052631578954
+   Marketing associate professionals,3554,31708.5,17.73,618.7,36.9,6.4,-6.684210526315787
+   Finance officers,4124,29859.5,17.31,584.4,36.0,5.3,-8.89473684210527
+   Data entry administrators,4152,28415.7,15.84,554.0,36.8,9.4,-16.63157894736842
+   Financial administrative occupations n.e.c.,4129,26541.6,15.42,525.0,35.0,3.8,-18.842105263157897
